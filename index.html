@@ -1,322 +1,125 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="logo.png">
-
-<link rel="apple-touch-icon" href="logo.png">
-
-    <meta name="description" content="يقوم Virexa Lab ببناء قنوات تحويل عالية الأداء وأنظمة نمو للعلامات التجارية المتميزة لزيادة الإيرادات باستخدام استراتيجيات تعتمد على البيانات.">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Virexa Lab | أنظمة تحويل عالية القيمة">
-    <meta property="og:description" content="نقوم ببناء أنظمة تحويل ومبيعات للعلامات التجارية الفاخرة.">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1200&q=80">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
-
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Virexa Lab شركة تقنية في صنعاء، اليمن، تطوّر حلولاً رقمية للتجارة الإلكترونية وإدارة الأعمال التجارية.">
+  <meta name="keywords" content="Virexa Lab, حلول التجارة الإلكترونية, إدارة المتاجر, إدارة المخزون, اليمن, صنعاء">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Virexa Lab — حلول رقمية لتجارة أكثر تنظيماً">
+  <meta property="og:description" content="نبني منتجات وأنظمة رقمية تساعد التجار على إدارة أعمالهم وربط قنوات البيع وشبكات إعادة البيع.">
+  <meta property="og:image" content="logo.svg">
+  <title>Virexa Lab | حلول تقنية للتجارة الإلكترونية</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<!-- Navigation -->
-<nav class="navbar">
-    <div class="container">
-        <a href="#" class="logo">VIREXA<span class="dot">.</span>LAB</a>
-
-        <ul class="nav-links">
-            <li><a href="#services">الخدمات</a></li>
-            <li><a href="#process">آلية العمل</a></li>
-            <li><a href="#case-studies">النتائج</a></li>
-            <li><a href="#contact" class="btn-nav">احجز مكالمة استراتيجية</a></li>
-        </ul>
-
-        <div class="menu-toggle">
-            <i class="fas fa-bars"></i>
-        </div>
+  <div class="announcement"><span class="status-dot"></span> نصمّم حلولاً تنطلق من احتياجات التجارة في السوق اليمني</div>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Virexa Lab - الرئيسية">
+        <img src="logo.svg" alt="" width="42" height="42">
+        <span class="brand-name">VIREXA <b>LAB</b><small>COMMERCE TECHNOLOGY</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <a href="#about">من نحن</a>
+        <a href="#focus">مجالاتنا</a>
+        <a href="#approach">منهجيتنا</a>
+        <a href="#vision">ما نطوّره</a>
+        <a class="nav-cta" href="#contact">تواصل معنا <span>↗</span></a>
+      </nav>
     </div>
-</nav>
+  </header>
 
-<!-- Hero Section -->
-<header class="hero">
-    <div class="hero-bg"></div>
-
-    <div class="container hero-content">
-
-        <h1 class="fade-in">
-            نحن نصمم أنظمة الإيرادات للعلامات التجارية الإلكترونية المتميزة
-            <span class="highlight">العلامات المتميزة</span>
-        </h1>
-
-        <p class="fade-in delay-1">
-            ليس مجرد تصميم — بل أنظمة تحويل مثبتة تزيد المبيعات بنسبة من 30% إلى 200% للعلامات التجارية الرائدة
-        </p>
-
-        <div class="hero-btns fade-in delay-2">
-            <a href="#contact" class="btn btn-primary">احجز مكالمة استراتيجية</a>
-            <a href="case-studies.html" class="btn btn-secondary">عرض نتائج المشاريع</a>
+  <main>
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> TECHNOLOGY FOR COMMERCE <span class="eyebrow-ar">تقنية تصنع فرقاً في الأعمال</span></div>
+          <h1>نحو تجارة<br><span>أكثر ذكاءً</span><br>وترابطاً.</h1>
+          <p class="hero-lead">نطوّر حلولاً رقمية تساعد التجار على تنظيم أعمالهم، وإدارة عمليات البيع، وربط المنتجات والطلبات وقنوات التجارة في تجربة واحدة أكثر وضوحاً وكفاءة.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">ابدأ محادثة <span>↗</span></a>
+            <a class="text-link" href="#about">اكتشف Virexa Lab <span>←</span></a>
+          </div>
+          <div class="hero-meta"><span>صنعاء، اليمن</span><i></i><span>حلول رقمية للتجارة والأعمال</span></div>
         </div>
-
-    </div>
-</header>
-
-<!-- Social Proof -->
-<section class="stats">
-    <div class="container">
-        <div class="stats-grid">
-
-            <div class="stat-item">
-                <h3>45%</h3>
-                <p>متوسط زيادة معدل التحويل</p>
-            </div>
-
-            <div class="stat-item">
-                <h3>3x</h3>
-                <p>عائد الاستثمار من الإعلانات</p>
-            </div>
-
-            <div class="stat-item">
-                <h3>120+</h3>
-                <p>قنوات بيع تم تحسينها</p>
-            </div>
-
+        <div class="hero-visual" aria-label="تصوّر بصري لمنظومة إدارة التجارة">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="visual-core"><img src="logo.svg" alt="شعار Virexa Lab"></div>
+          <div class="visual-label label-top"><span class="mini-dot"></span> CONNECTED COMMERCE</div>
+          <div class="visual-label label-bottom">VIREXA SYSTEMS <span>01 / 04</span></div>
+          <div class="float-card card-products"><span class="card-icon">▦</span><span><b>المنتجات</b><small>بيانات منظمة</small></span><strong>↗</strong></div>
+          <div class="float-card card-orders"><span class="card-icon">↗</span><span><b>الطلبات</b><small>عمليات مترابطة</small></span><strong class="live-mark">●</strong></div>
+          <div class="float-card card-network"><span class="network-symbol">⌘</span><span><b>شبكات البيع</b><small>قنوات متعددة</small></span></div>
+          <div class="visual-index">V / 2026</div>
         </div>
-    </div>
-</section>
+      </div>
+      <div class="hero-bottom container"><span>BUILDING DIGITAL SOLUTIONS FOR SMARTER COMMERCE.</span><span class="scroll-cue">مرّر لاكتشاف المزيد <b>↓</b></span></div>
+    </section>
 
-<!-- Services -->
-<section id="services" class="services">
+    <section class="intro-section section-pad" id="about">
+      <div class="container intro-grid">
+        <div class="section-kicker"><span>01</span><i></i> من نحن</div>
+        <div class="intro-content">
+          <p class="overline">VIREXA LAB / ABOUT</p>
+          <h2>التجارة تتحرك بسرعة.<br><span>نحن نبني ما يساعدها على التقدّم.</span></h2>
+          <div class="intro-bottom">
+            <p>Virexa Lab شركة تقنية متخصصة في تطوير الحلول الرقمية للتجارة الإلكترونية وإدارة الأعمال التجارية. نؤمن أن التقنية الجيدة لا تعقّد العمل؛ بل تجعل تفاصيله أوضح، وقراراته أسهل، وعملياته أكثر ترابطاً.</p>
+            <p>نبدأ من فهم التحديات الفعلية التي يواجهها التجار في السوق، ثم نحوّلها إلى منتجات وأنظمة عملية قابلة للتطوير والنمو.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="container">
+    <section class="focus-section section-pad" id="focus">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="overline">WHAT WE FOCUS ON</p><h2>نركّز على ما يحرّك<br><span>الأعمال التجارية.</span></h2></div>
+          <p>مجالات مترابطة، يجمعها هدف واحد: مساعدة النشاط التجاري على العمل بصورة أكثر تنظيماً وكفاءة.</p>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card focus-main"><div class="focus-top"><span>01 / COMMERCE</span><span class="focus-arrow">↗</span></div><div class="focus-icon">⌂</div><h3>حلول التجارة الإلكترونية</h3><p>تطوير تجارب وأدوات رقمية تدعم عمليات البيع عبر الإنترنت وتساعد على إدارة النشاط التجاري من مكان واحد.</p><div class="focus-line"></div></article>
+          <article class="focus-card"><div class="focus-top"><span>02 / OPERATIONS</span><span class="focus-arrow">↗</span></div><div class="focus-icon">▤</div><h3>إدارة العمليات التجارية</h3><p>أنظمة لتنظيم المنتجات والمخزون والطلبات ومتابعة سير العمل اليومي بوضوح.</p><div class="focus-line"></div></article>
+          <article class="focus-card"><div class="focus-top"><span>03 / SALES NETWORKS</span><span class="focus-arrow">↗</span></div><div class="focus-icon">⌘</div><h3>ربط قنوات البيع وشبكات إعادة البيع</h3><p>حلول تساعد الموردين والتجار والمسوقين على التعاون وتبادل معلومات المنتجات والتوافر والطلبات.</p><div class="focus-line"></div></article>
+          <article class="focus-card"><div class="focus-top"><span>04 / DIGITAL PRODUCTS</span><span class="focus-arrow">↗</span></div><div class="focus-icon">◇</div><h3>بناء المنتجات الرقمية</h3><p>تحويل المشكلات المتكررة في السوق إلى منتجات تقنية عملية، واضحة الاستخدام وقابلة للتوسع.</p><div class="focus-line"></div></article>
+        </div>
+      </div>
+    </section>
 
-<div class="section-header">
-<span class="subtitle">خبراتنا</span>
-<h2>هندسة التحويل</h2>
-</div>
+    <section class="principles-section section-pad" id="approach">
+      <div class="container principles-layout">
+        <div class="principles-intro"><p class="overline">HOW WE THINK</p><h2>تقنية تبدأ<br>من <span>الواقع.</span></h2><p>لا نبدأ من افتراضات جاهزة. نبدأ من طبيعة العمل، والأشخاص الذين يديرونه، والتحديات التي تعيق نموه.</p></div>
+        <div class="principles-list">
+          <article><span>01</span><div><h3>نفهم قبل أن نبني</h3><p>نحلّل احتياج النشاط التجاري وسير عملياته قبل اقتراح أي حل تقني.</p></div><b>↗</b></article>
+          <article><span>02</span><div><h3>نبسّط التعقيد</h3><p>نحوّل الخطوات المتفرقة والعمليات اليدوية إلى تجارب رقمية أكثر تنظيماً.</p></div><b>↗</b></article>
+          <article><span>03</span><div><h3>نبني للنمو</h3><p>نراعي قابلية التطوير والتوسع حتى يواكب الحل تطور احتياجات العمل.</p></div><b>↗</b></article>
+        </div>
+      </div>
+    </section>
 
-<div class="services-grid">
+    <section class="vision-section section-pad" id="vision">
+      <div class="container vision-panel">
+        <div class="vision-copy"><p class="overline">IN DEVELOPMENT / OUR DIRECTION</p><span class="vision-tag"><i></i> توجهنا القادم</span><h2>منظومة رقمية<br>تربط أطراف <span>التجارة.</span></h2><p>نعمل على دراسة وتطوير حلول تساعد الموردين والتجار والمسوقين على إدارة المنتجات والتوافر والطلبات وشبكات إعادة البيع بصورة أكثر ترابطاً.</p><p class="vision-note">نحن في مرحلة بناء وتطوير منتجاتنا. سنشارك التفاصيل والتحديثات عند جاهزيتها.</p></div>
+        <div class="vision-art" aria-hidden="true"><div class="art-ring ring-a"></div><div class="art-ring ring-b"></div><div class="art-node node-center"><img src="logo.svg" alt=""></div><div class="art-node node-one">SUPPLIER</div><div class="art-node node-two">MERCHANT</div><div class="art-node node-three">RESELLER</div><div class="art-link link-a"></div><div class="art-link link-b"></div><div class="art-link link-c"></div><span class="art-caption">A MORE CONNECTED COMMERCE NETWORK</span></div>
+      </div>
+    </section>
 
-<div class="service-card">
-<i class="fas fa-layer-group"></i>
-<h3>صفحات هبوط عالية التحويل</h3>
-<p>
-صفحات مصممة خصيصًا لزيادة الإيرادات. نحن نصمم باستخدام علم النفس التسويقي وليس الجماليات فقط.
-</p>
-</div>
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-layout">
+        <div><p class="overline">LET'S CONNECT</p><h2>لديك فكرة أو تحدٍ<br><span>في عملك التجاري؟</span></h2><p class="contact-lead">يسعدنا أن نتعرّف على نشاطك التجاري، ونسمع عن التحديات التي تواجهك، ونبحث كيف يمكن للتقنية أن تصنع فرقاً.</p><div class="contact-location"><span class="location-pin">⌖</span><span><b>صنعاء، اليمن</b><small>نعمل انطلاقاً من احتياجات السوق المحلي</small></span></div></div>
+        <div class="contact-card"><p class="overline">GET IN TOUCH</p><h3>تواصل مع Virexa Lab</h3><p>اختر القناة الأنسب لك، وسنكون سعداء بالتواصل.</p><a class="contact-channel whatsapp" href="https://wa.me/967779720318" target="_blank" rel="noopener noreferrer"><span class="channel-icon">◉</span><span><b>واتساب</b><small>ابدأ محادثة مباشرة</small></span><strong>↗</strong></a><a class="contact-channel" href="https://www.instagram.com/virexa.lab/" target="_blank" rel="noopener noreferrer"><span class="channel-icon">◎</span><span><b>Instagram</b><small>@virexa.lab</small></span><strong>↗</strong></a><a class="contact-channel" href="https://www.facebook.com/virexa.labb?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer"><span class="channel-icon">f</span><span><b>Facebook</b><small>Virexa Lab</small></span><strong>↗</strong></a><div class="email-pending">البريد الإلكتروني الرسمي <span>سيظهر هنا بعد تأكيد عنوانه</span></div></div>
+      </div>
+    </section>
+  </main>
 
-<div class="service-card">
-<i class="fas fa-funnel-dollar"></i>
-<h3>تحسين قنوات البيع</h3>
-<p>
-اختبارات وتحسينات تعتمد على البيانات (A/B Testing) لتعظيم العائد من كل زائر.
-</p>
-</div>
-
-<div class="service-card">
-<i class="fas fa-chess-knight"></i>
-<h3>أنظمة استراتيجيات النمو</h3>
-<p>
-هيكل تحويل متكامل للعلامات التجارية المتميزة — من جذب الزوار إلى تحويلهم إلى عملاء أوفياء.
-</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- Case Studies -->
-<section id="case-studies" class="case-studies">
-
-<div class="container">
-
-<div class="section-header">
-<span class="subtitle">الدليل</span>
-<h2>دراسات الحالة</h2>
-</div>
-
-<div class="case-grid">
-
-<!-- Case 1 -->
-<div class="case-card">
-<img src="roseberryy.jpg.png" alt="مشروع Roseberryy">
-
-<div class="case-content">
-<span class="tag">متجر إلكتروني</span>
-
-<h4>Roseberryy - أزياء فاخرة</h4>
-
-<div class="case-stats">
-<div><strong>100%</strong> <span>تصميم فاخر</span></div>
-<div><strong>100%</strong> <span>متوافق مع الجوال</span></div>
-</div>
-
-<a href="case-studies.html">
-اقرأ دراسة الحالة <i class="fas fa-arrow-left"></i>
-</a>
-
-</div>
-</div>
-
-<!-- Case 2 -->
-<div class="case-card">
-
-<img src="abrarstudio.jpg.png" alt="مشروع Abrar Studio">
-
-<div class="case-content">
-
-<span class="tag">موقع أعمال</span>
-
-<h4>Abrar Studio - وكالة إبداعية</h4>
-
-<div class="case-stats">
-<div><strong>حديث</strong> <span>تصميم نظيف</span></div>
-<div><strong>100%</strong> <span>متجاوب</span></div>
-</div>
-
-<a href="case-studies.html">
-اقرأ دراسة الحالة <i class="fas fa-arrow-left"></i>
-</a>
-
-</div>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- Process -->
-<section id="process" class="process">
-
-<div class="container">
-
-<div class="section-header">
-<span class="subtitle">كيف نعمل</span>
-<h2>نظام Virexa</h2>
-</div>
-
-<div class="process-steps">
-
-<div class="step">
-<div class="step-number">01</div>
-<h4>تحليل الاستراتيجية</h4>
-<p>نقوم بتحليل قنوات البيع الحالية وتحديد نقاط تسرب العملاء.</p>
-</div>
-
-<div class="step">
-<div class="step-number">02</div>
-<h4>تصميم مسار التحويل</h4>
-<p>نصمم رحلة المستخدم لتعظيم القيمة من كل زائر.</p>
-</div>
-
-<div class="step">
-<div class="step-number">03</div>
-<h4>البناء والتحسين</h4>
-<p>نقوم بتطوير النظام مع اختبارات مستمرة لضمان الأداء.</p>
-</div>
-
-<div class="step">
-<div class="step-number">04</div>
-<h4>التوسع</h4>
-<p>نقوم بتسليمك نظام مبيعات يعمل تلقائيًا حتى أثناء نومك.</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- About -->
-<section class="about">
-
-<div class="container">
-
-<div class="about-content">
-
-<h2>
-نحن لا نصمم فقط<br>
-نحن نصنع الإيرادات
-</h2>
-
-<p>
-في Virexa Lab نؤمن أن الفرق بين موقع جميل وآلة مبيعات حقيقية هو البيانات.
-</p>
-
-<p>
-نحن نجمع بين التصميم الفاخر وعلم نفس التحويل القوي لتحقيق أفضل النتائج.
-</p>
-
-<p>
-فلسفتنا بسيطة: إذا لم يساعدك ذلك على بيع المزيد — فلن نقوم به.
-</p>
-
-</div>
-</div>
-</section>
-
-<!-- CTA -->
-<section id="contact" class="cta-section">
-
-<div class="container">
-
-<div class="cta-box">
-
-<h2>هل أنت مستعد لتوسيع علامتك التجارية؟</h2>
-
-<p>
-نحن نقبل فقط 3 عملاء شهريًا لضمان تقديم أقصى جودة واهتمام.
-</p>
-
-<div class="booking-options">
-
-<a href="https://wa.me/967779720318?text=Hi%20Virexa%20Lab,%20I%20want%20to%20book%20a%20strategy%20call"
-target="_blank"
-class="btn btn-primary btn-whatsapp">
-
-<i class="fab fa-whatsapp"></i>
-احجز عبر واتساب
-
-</a>
-
-</div>
-
-<p class="note">
-<i class="fas fa-lock"></i>
-رد سريع — بدون رسائل مزعجة — فقط استشارة استراتيجية.
-</p>
-
-</div>
-</div>
-</section>
-
-<!-- Footer -->
-<footer>
-
-<div class="container footer-content">
-
-<div class="footer-logo">
-VIREXA<span class="dot">.</span>LAB
-</div>
-
-<div class="footer-links">
-<a href="privacy.html">سياسة الخصوصية</a>
-<a href="terms.html">شروط الخدمة</a>
-<a href="#contact">تواصل معنا</a>
-</div>
-<div class="copyright">
-© <span id="year"></span> Virexa Lab — جميع الحقوق محفوظة
-</div>
-</div>
-</footer>
-<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-
-<script src="script.js"></script>
-
+  <footer class="site-footer"><div class="container footer-top"><a class="brand footer-brand" href="#top"><img src="logo.svg" alt="" width="38" height="38"><span class="brand-name">VIREXA <b>LAB</b><small>COMMERCE TECHNOLOGY</small></span></a><p>نطوّر حلولاً رقمية لتجارة أكثر تنظيماً ونمواً.</p><a class="back-top" href="#top">العودة للأعلى ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Virexa Lab. جميع الحقوق محفوظة.</span><span>SANAA, YEMEN <i></i> BUILDING DIGITAL SOLUTIONS FOR SMARTER COMMERCE.</span></div></footer>
+  <script src="script.js"></script>
 </body>
 </html>
